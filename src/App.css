@@ -1,0 +1,187 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn { animation: fadeIn 1.2s ease forwards; }
+.animate-fadeInUp { animation: fadeInUp 1.5s ease forwards; }
+
+@keyframes shimmer {
+  0% { background-position: -500px 0; }
+  100% { background-position: 500px 0; }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 215, 0, 0.1) 25%,
+    rgba(255, 215, 0, 0.5) 50%,
+    rgba(255, 215, 0, 0.1) 75%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 3s infinite linear;
+  background-clip: text;
+ -webkit-background-clip: text;
+
+}
+
+@keyframes shine {
+  0% {
+    background-position: -200% center;
+  }
+  50% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes lightningPulse {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes lightGlow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+@keyframes electricGlow {
+  0%, 100% { box-shadow: 0 0 10px rgba(234,179,8,0.2), 0 0 20px rgba(234,179,8,0.1); }
+  50% { box-shadow: 0 0 25px rgba(234,179,8,0.4), 0 0 40px rgba(234,179,8,0.3); }
+}
+
+@keyframes logoPulse {
+  0%, 100% { text-shadow: 0 0 10px rgba(234,179,8,0.4), 0 0 20px rgba(234,179,8,0.2); }
+  50% { text-shadow: 0 0 25px rgba(234,179,8,0.8), 0 0 40px rgba(234,179,8,0.5); }
+}
+
+
+
+@keyframes roadSpeed {
+  0% { transform: translateX(0); opacity: 0.4; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+.animate-roadSpeed { animation: roadSpeed 2s linear infinite; }
+
+@keyframes enginePulse {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+.animate-enginePulse { animation: enginePulse 5s ease-in-out infinite; }
+.animate-enginePulseFast { animation: enginePulse 3s ease-in-out infinite; }
+
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 0.2; transform: scale(0.8); }
+}
+
+@keyframes shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.animate-float { animation: float 4s ease-in-out infinite; }
+.animate-sparkle { animation: sparkle 2.5s ease-in-out infinite; }
+.animate-shimmer { background-size: 200% 200%; animation: shimmer 4s linear infinite; }
+.animate-pulse-slow { animation: pulse 6s infinite; }
+
+
+@keyframes glowPulse {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(255,182,193,0.4)); }
+  50% { filter: drop-shadow(0 0 25px rgba(255,192,203,0.8)); }
+}
+
+@keyframes glowPulseFast {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(255,105,180,0.6)); }
+  50% { filter: drop-shadow(0 0 30px rgba(255,182,193,1)); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
+
+@keyframes glitterText {
+  0%, 100% { text-shadow: 0 0 5px rgba(255,182,193,0.5); }
+  50% { text-shadow: 0 0 20px rgba(255,192,203,0.9); }
+}
+
+@keyframes softPulse {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+@keyframes pulseGlowFast {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+
+.animate-glowPulse { animation: glowPulse 3s ease-in-out infinite; }
+.animate-glowPulseFast { animation: glowPulseFast 1.5s ease-in-out infinite; }
+.animate-twinkle { animation: twinkle 4s ease-in-out infinite; }
+.animate-glitterText { animation: glitterText 2s ease-in-out infinite; }
+.animate-softPulse { animation: softPulse 3s ease-in-out infinite; }
+.animate-pulseGlow { animation: pulseGlow 6s ease-in-out infinite; }
+.animate-pulseGlowFast { animation: pulseGlowFast 3s ease-in-out infinite; }
